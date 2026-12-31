@@ -29,3 +29,4 @@ patchedDependencies:
 
 # Docker builds can prune packages that use one of the root patches.
 allowUnusedPatches: true
+trustLockfile: true
